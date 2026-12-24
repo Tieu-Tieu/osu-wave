@@ -24,7 +24,7 @@ struct RoomView: View {
     }
 
     var body: some View {
-        NavigationStack {
+        CompatNavigationStack {
             List {
                 if let wire = room.wire {
                     connected(wire)

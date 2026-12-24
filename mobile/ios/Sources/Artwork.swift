@@ -362,7 +362,7 @@ struct NowPlaying<Heart: View>: View {
                         }.listStyle(.plain)
                     }
                     if i > 1 { Spacer() }
-                }.padding().presentationDetents(i == 0 ? [.large] : [.medium,.large]).tint(WaveDesign.accent)
+                }.padding().compatDetents(largeOnly: i == 0).tint(WaveDesign.accent)
             }
         }
     }
@@ -468,15 +468,14 @@ struct NowPlaying<Heart: View>: View {
                             .disabled(player.following || player.connectCommand != nil)
                     }.frame(height: 54).padding(.horizontal,-10).foregroundStyle(.white)
                     Spacer(minLength: 8)
-                    let layout = wide ? AnyLayout(HStackLayout(spacing: 32)) : AnyLayout(VStackLayout(spacing: geo.size.height > 700 ? 43 : 16))
-                    layout {
+                    FlexStack(horizontal: wide, across: 32, down: geo.size.height > 700 ? 43 : 16) {
                         Sleeve(image: player.artwork ?? fallbackCover(player.current?.title ?? ""), edge: size, square: vinyl)
                         detail
                     }
                     Spacer(minLength: 8)
                     tray.padding(.bottom,8)
                 }.padding(.horizontal,21).frame(minHeight: geo.size.height)
-            }.scrollIndicators(.hidden)
+            }.compatHiddenIndicators()
         }.fullScreenCover(isPresented: $phoneSpectrum) {
             GeometryReader { bounds in
                 ScrollView {

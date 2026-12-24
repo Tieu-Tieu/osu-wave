@@ -324,7 +324,7 @@ struct RestoreView: View {
                     }.buttonStyle(.plain).disabled(saved)
                         .listRowSeparator(.hidden).listRowInsets(EdgeInsets(top: 8,leading: 8,bottom: 8,trailing: 8))
                         .listRowBackground(RoundedRectangle(cornerRadius: 11).fill(selected.contains(song.id) ? WaveDesign.accent.opacity(0.10) : Color.clear).padding(.vertical,2))
-                }.listStyle(.plain).scrollContentBackground(.hidden).scrollDismissesKeyboard(.immediately).padding(.horizontal,-8)
+                }.listStyle(.plain).compatHiddenListBackground().compatDismissesKeyboard().padding(.horizontal,-8)
             }
             HStack {
                 Text(L("Выбрано", "Selected") + " " + String(selected.count)).bold()
@@ -364,7 +364,7 @@ struct RestoreView: View {
             else if !songs.isEmpty { library }
             else if status.isEmpty { Text(PCText.nothing) }
         }
-        .padding(.horizontal,21).padding(.bottom,4).toolbar(.hidden,for: .navigationBar)
+        .padding(.horizontal,21).padding(.bottom,4).navigationBarHidden(true)
         .frame(maxWidth: 760)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(VinylSurface(name: vinyl ? "vinyl_paper" : "classic_paper"))

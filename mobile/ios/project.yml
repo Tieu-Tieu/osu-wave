@@ -1,7 +1,7 @@
 name: Wave
 options:
   deploymentTarget:
-    iOS: "16.0"
+    iOS: "15.0"
 packages:
   ZIPFoundation:
     url: https://github.com/weichsel/ZIPFoundation.git

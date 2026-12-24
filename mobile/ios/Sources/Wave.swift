@@ -792,7 +792,7 @@ struct LibraryView: View {
                         option(L("Помощь и о приложении", "Help and about"),"help") { guide = true }
                     }
                 }.padding(.horizontal,21).padding(.vertical,10)
-            }.scrollIndicators(.hidden)
+            }.compatHiddenIndicators()
         }.buttonStyle(.plain).foregroundStyle(.white)
     }
 
@@ -817,12 +817,17 @@ struct LibraryView: View {
     private func sidebar(tablet: Bool = false, compact: Bool = false) -> some View {
         VStack(spacing: 8) {
             HStack(spacing: tablet ? 6 : 3) {
-                ViewThatFits(in: .horizontal) {
-                    WaveBrand().fixedSize()
-                    HStack(spacing: 6) {
-                        WaveDesign.graphic("wave_logo").resizable().frame(width: 28, height: 28)
-                        Text("osu!wave").font(WaveDesign.font(19,800)).tracking(-0.9)
-                    }.fixedSize()
+                if #available(iOS 16.0, *) {
+                    ViewThatFits(in: .horizontal) {
+                        WaveBrand().fixedSize()
+                        HStack(spacing: 6) {
+                            WaveDesign.graphic("wave_logo").resizable().frame(width: 28, height: 28)
+                            Text("osu!wave").font(WaveDesign.font(19,800)).tracking(-0.9)
+                        }.fixedSize()
+                        WaveDesign.graphic("wave_logo").resizable().frame(width: 32, height: 32)
+                            .accessibilityLabel("osu!wave")
+                    }
+                } else {
                     WaveDesign.graphic("wave_logo").resizable().frame(width: 32, height: 32)
                         .accessibilityLabel("osu!wave")
                 }
@@ -1044,7 +1049,7 @@ struct LibraryView: View {
                             Button(L("С ПК", "From PC")) { pc.open = true }.disabled(room.wire != nil || busy || failed)
                         } label: { WaveGlyph("dots",21).foregroundStyle(WaveDesign.muted).frame(width: 29, height: 44) }
                     }.listRowBackground(RoundedRectangle(cornerRadius: 13).fill(active ? pink.opacity(0.067) : Color.clear)).listRowSeparator(.hidden).listRowInsets(EdgeInsets(top: 7.5, leading: 10, bottom: 7.5, trailing: 6))
-                }.listStyle(.plain).scrollContentBackground(.hidden).padding(.horizontal,-10)
+                }.listStyle(.plain).compatHiddenListBackground().padding(.horizontal,-10)
             }
         }
     }
@@ -1116,8 +1121,7 @@ struct LibraryView: View {
         }
     }
     private func navItem(_ title: String, _ icon: String, _ selected: Bool = false, horizontal: Bool) -> some View {
-        let layout = horizontal ? AnyLayout(HStackLayout(spacing: 6)) : AnyLayout(VStackLayout(spacing: 6))
-        return layout {
+        return FlexStack(horizontal: horizontal, across: 6, down: 6) {
             WaveGlyph(icon, horizontal ? 16 : 21)
             Text(title).font(WaveDesign.font(horizontal ? 13 : 11, 700)).lineLimit(1).minimumScaleFactor(0.7)
         }.foregroundStyle(selected ? pink : WaveDesign.muted).frame(maxWidth: .infinity, minHeight: horizontal ? 50 : 58)
@@ -1189,7 +1193,7 @@ struct LibraryView: View {
                 else { wallpaper.backdrop(geo.size).ignoresSafeArea() }
                 if preferences { settingsPanel.frame(maxWidth: 680) }
                 else if needsIntro { intro }
-                else if sampleDownloads { NavigationStack { RestoreView(index: Catalog.Index(catalog.music), receive: receive, cloud: true) } }
+                else if sampleDownloads { CompatNavigationStack { RestoreView(index: Catalog.Index(catalog.music), receive: receive, cloud: true) } }
                 else if wide {
                     VStack(spacing: 0) {
                         sidebar(tablet: true, compact: geo.size.width < 1090).padding(.horizontal,22)
@@ -1345,7 +1349,7 @@ struct LibraryView: View {
         }
         .sheet(isPresented: Binding(get: { preferenceDetail != nil },set: { if !$0 { preferenceDetail = nil } }), onDismiss: {
             if openWallpaper { openWallpaper = false; themes = true }
-        }) { ScrollView { preferenceSheet.tint(pink) }.presentationDetents(preferenceDetail == 1 ? [.large] : [.medium, .large]) }
+        }) { ScrollView { preferenceSheet.tint(pink) }.compatDetents(largeOnly: preferenceDetail == 1) }
         .fullScreenCover(isPresented: $themes) { WallpaperEditor(model: wallpaper).tint(pink) }
         .fullScreenCover(isPresented: $expanded) {
             NowPlaying(player: player, heart: { heart(player.current) }).tint(pink)

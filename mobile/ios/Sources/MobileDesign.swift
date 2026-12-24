@@ -148,8 +148,7 @@ struct WelcomeScreen: View {
             let width = min(geo.size.width / (split ? 2 : 1), 460)
             let scale = min(1, width/394, max(0.5,(geo.size.height - 504)/246))
             ScrollView {
-                let layout = split ? AnyLayout(HStackLayout(spacing: 20)) : AnyLayout(VStackLayout(spacing: 0))
-                layout {
+                FlexStack(horizontal: split, across: 20, down: 0) {
                     VStack(spacing: 0) {
                     Button(action: skip) { WaveBrand() }.padding(.top, 8)
                     Sleeve(image: UIImage(named: vinyl ? "absolute.jpg" : "jacket0.png"), edge: (square ? 237.39 : 204.18)*scale, square: square)
@@ -174,7 +173,7 @@ struct WelcomeScreen: View {
                     }.padding(.horizontal, 21).padding(.bottom, max(4,38-geo.safeAreaInsets.bottom))
                 }.frame(width: split ? min(geo.size.width - 24, 940) : width).frame(minHeight: geo.size.height)
                     .frame(maxWidth: .infinity).multilineTextAlignment(.center)
-            }.scrollIndicators(.hidden)
+            }.compatHiddenIndicators()
         }.background(VinylSurface(name: square ? "vinyl_hero" : "classic_hero"))
             .buttonStyle(.plain).foregroundStyle(.white)
     }

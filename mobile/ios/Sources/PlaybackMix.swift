@@ -105,7 +105,7 @@ struct StreamMixerButton: View {
                 }
                 WaveMixPanel(player: player, mods: false)
             }
-            .padding().presentationDetents([.large]).tint(WaveDesign.accent)
+            .padding().compatDetents(largeOnly: true).tint(WaveDesign.accent)
             .preferredColorScheme(.dark)
         }
     }

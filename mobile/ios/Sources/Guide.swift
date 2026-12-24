@@ -2,7 +2,7 @@ import SwiftUI
 
 struct Guide: View {
     var body: some View {
-        NavigationStack {
+        CompatNavigationStack {
             List {
                 Section(L("1 · Скачай карту", "1 · Download a beatmap")) {
                     Link(L("Открыть карты на osu!", "Browse beatmaps on osu!"), destination: URL(string: "https://osu.ppy.sh/beatmapsets")!)

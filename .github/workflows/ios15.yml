@@ -1,0 +1,40 @@
+name: iOS 15 build
+on:
+  push:
+    branches: [main]
+    paths: ['mobile/ios/**', '.github/workflows/ios15.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build unsigned IPA
+        working-directory: mobile/ios
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: '1'
+        run: |
+          brew install xcodegen
+          mkdir -p out
+          bash build-device.sh 2>&1 | tee out/build.log
+      - name: Publish IPA
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete ios15 --yes --cleanup-tag || true
+          gh release create ios15 mobile/ios/out/ipa/*.ipa --target "$GITHUB_SHA" --title "osu!wave iOS 15 (test)" --notes "Unsigned test build for iOS 15."
+      - name: Save the build log for debugging
+        if: always()
+        run: |
+          mkdir -p /tmp/log
+          grep -E 'error:|BUILD|is only available' mobile/ios/out/build.log > /tmp/log/errors.txt || true
+          tail -n 300 mobile/ios/out/build.log > /tmp/log/tail.txt || true
+          echo "$GITHUB_SHA ${{ job.status }}" > /tmp/log/status.txt
+          cd /tmp/log
+          git init -q -b ci-log
+          git add .
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "build log"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" ci-log

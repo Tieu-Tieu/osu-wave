@@ -525,10 +525,10 @@ struct ConnectView: View {
                         .disabled(model.working).accessibilityLabel(PCText.save)
                 }
             }.buttonStyle(.borderless).listRowBackground(Color.clear).listRowSeparator(.hidden)
-        }.listStyle(.plain).scrollContentBackground(.hidden)
+        }.listStyle(.plain).compatHiddenListBackground()
     }
     var body: some View {
-        NavigationStack {
+        CompatNavigationStack {
             VStack(spacing: 12) {
                 if !model.message.isEmpty { Text(model.message).font(.headline).textSelection(.enabled) }
                 if let list = model.library { catalog(list) }
