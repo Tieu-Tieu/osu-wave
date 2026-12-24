@@ -8,8 +8,8 @@ permissions:
   contents: write
 jobs:
   build:
-    runs-on: macos-15
-    timeout-minutes: 25
+    runs-on: macos-15-intel
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v6
       - name: Build unsigned IPA
