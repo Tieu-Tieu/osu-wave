@@ -1,0 +1,124 @@
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/osu-wave/osu-wave/mobile/ios/Wave.xcodeproj
+Failed frontend command:
+/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/Artwork.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/BackupPanel.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/Catalog.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/Compat.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/ConnectTransport.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/ConnectView.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/DirectPC.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/GuestDeck.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/Guide.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/LibraryBackup.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/ListeningRoom.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileUpdate.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/PairedPC.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/PlaybackMix.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/PlaylistGallery.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/ProfileMusic.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/RestorePC.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/RoomLogin.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/RoomView.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/RoomWire.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/Wallpaper.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/Wave.swift /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/DerivedSources/GeneratedAssetSymbols.swift -supplementary-output-file-map /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/supplementaryOutputs-2 -target arm64-apple-ios15.0 -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -I /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Products/Release-iphoneos -F /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Products/Release-iphoneos/PackageFrameworks -F /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Products/Release-iphoneos -no-color-diagnostics -g -debug-info-format\=dwarf -dwarf-version\=4 -module-cache-path /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/ModuleCache.noindex -swift-version 5 -enforce-exclusivity\=checked -O -serialize-debugging-options -const-gather-protocols-file /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/Wave_const_extract_protocols.json -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/osu-wave/osu-wave/mobile/ios -resource-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift -file-compilation-dir /Users/runner/work/osu-wave/osu-wave/mobile/ios -Xcc -ivfsstatcache -Xcc /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -Xcc -I/Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/swift-overrides.hmap -Xcc -iquote -Xcc /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Wave-generated-files.hmap -Xcc -I/Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Wave-own-target-headers.hmap -Xcc -I/Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Wave-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave-84ff1a5e9a50a50551fadf5f7470f6b6-VFS-iphoneos/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Wave-project-headers.hmap -Xcc -I/Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/DerivedSources -import-objc-header /Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/ProfileAudio.h -pch-output-dir /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/PrecompiledHeaders -module-name Wave -frontend-parseable-output -disable-clang-spi -target-sdk-version 18.5 -target-sdk-name iphoneos18.5 -external-plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins\#/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server -external-plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/local/lib/swift/host/plugins\#/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server -in-process-plugin-server-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/local/lib/swift/host/plugins -enable-default-cmo -num-threads 4 -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/Artwork.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/BackupPanel.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/Catalog.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/Compat.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/ConnectTransport.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/ConnectView.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/DirectPC.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/GuestDeck.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/Guide.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/LibraryBackup.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/ListeningRoom.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/MobileDesign.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/MobileUpdate.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/PairedPC.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/PlaybackMix.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/PlaylistGallery.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/ProfileMusic.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/RestorePC.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/RoomLogin.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/RoomView.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/RoomWire.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/Wallpaper.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/Wave.o -o /Users/runner/work/osu-wave/osu-wave/mobile/ios/out/device/Build/Intermediates.noindex/Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/GeneratedAssetSymbols.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/Artwork.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/BackupPanel.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/Catalog.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/Compat.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/ConnectTransport.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/ConnectView.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/DirectPC.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/GuestDeck.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/Guide.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/LibraryBackup.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/ListeningRoom.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/MobileDesign.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/MobileUpdate.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/PairedPC.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/PlaybackMix.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/PlaylistGallery.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/ProfileMusic.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/RestorePC.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/RoomLogin.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/RoomView.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/RoomWire.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/Wallpaper.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/Wave.o -index-unit-output-path /Wave.build/Release-iphoneos/Wave.build/Objects-normal/arm64/GeneratedAssetSymbols.o
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/ConnectView.swift:426:16: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+            if DataScannerViewController.isSupported,
+               ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/ConnectView.swift:426:16: note: add 'if #available' version check
+            if DataScannerViewController.isSupported,
+               ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/ConnectView.swift:424:18: note: add @available attribute to enclosing instance method
+    private func scan() {
+                 ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/ConnectView.swift:412:8: note: add @available attribute to enclosing struct
+struct ConnectView: View {
+       ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/ConnectView.swift:427:66: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+               await AVCaptureDevice.requestAccess(for: .video), DataScannerViewController.isAvailable {
+                                                                 ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/ConnectView.swift:427:66: note: add 'if #available' version check
+               await AVCaptureDevice.requestAccess(for: .video), DataScannerViewController.isAvailable {
+                                                                 ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/ConnectView.swift:424:18: note: add @available attribute to enclosing instance method
+    private func scan() {
+                 ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/ConnectView.swift:412:8: note: add @available attribute to enclosing struct
+struct ConnectView: View {
+       ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:264:37: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+        func dataScanner(_ scanner: DataScannerViewController, didAdd addedItems: [RecognizedItem], allItems: [RecognizedItem]) {
+                                    ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:264:14: note: add @available attribute to enclosing instance method
+        func dataScanner(_ scanner: DataScannerViewController, didAdd addedItems: [RecognizedItem], allItems: [RecognizedItem]) {
+             ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:256:17: note: add @available attribute to enclosing class
+    final class Coordinator: NSObject, DataScannerViewControllerDelegate {
+                ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:264:84: error: 'RecognizedItem' is only available in iOS 16.0 or newer
+        func dataScanner(_ scanner: DataScannerViewController, didAdd addedItems: [RecognizedItem], allItems: [RecognizedItem]) {
+                                                                                   ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:264:14: note: add @available attribute to enclosing instance method
+        func dataScanner(_ scanner: DataScannerViewController, didAdd addedItems: [RecognizedItem], allItems: [RecognizedItem]) {
+             ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:256:17: note: add @available attribute to enclosing class
+    final class Coordinator: NSObject, DataScannerViewControllerDelegate {
+                ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:264:112: error: 'RecognizedItem' is only available in iOS 16.0 or newer
+        func dataScanner(_ scanner: DataScannerViewController, didAdd addedItems: [RecognizedItem], allItems: [RecognizedItem]) {
+                                                                                                               ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:264:14: note: add @available attribute to enclosing instance method
+        func dataScanner(_ scanner: DataScannerViewController, didAdd addedItems: [RecognizedItem], allItems: [RecognizedItem]) {
+             ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:256:17: note: add @available attribute to enclosing class
+    final class Coordinator: NSObject, DataScannerViewControllerDelegate {
+                ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:273:37: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+        func dataScanner(_ scanner: DataScannerViewController, becameUnavailableWithError error: DataScannerViewController.ScanningUnavailable) {
+                                    ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:273:14: note: add @available attribute to enclosing instance method
+        func dataScanner(_ scanner: DataScannerViewController, becameUnavailableWithError error: DataScannerViewController.ScanningUnavailable) {
+             ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:256:17: note: add @available attribute to enclosing class
+    final class Coordinator: NSObject, DataScannerViewControllerDelegate {
+                ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:273:98: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+        func dataScanner(_ scanner: DataScannerViewController, becameUnavailableWithError error: DataScannerViewController.ScanningUnavailable) {
+                                                                                                 ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:273:14: note: add @available attribute to enclosing instance method
+        func dataScanner(_ scanner: DataScannerViewController, becameUnavailableWithError error: DataScannerViewController.ScanningUnavailable) {
+             ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:256:17: note: add @available attribute to enclosing class
+    final class Coordinator: NSObject, DataScannerViewControllerDelegate {
+                ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:278:52: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+    func makeUIViewController(context: Context) -> DataScannerViewController {
+                                                   ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:278:10: note: add @available attribute to enclosing instance method
+    func makeUIViewController(context: Context) -> DataScannerViewController {
+         ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:254:8: note: add @available attribute to enclosing struct
+struct InviteCamera: UIViewControllerRepresentable {
+       ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:286:47: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+    func updateUIViewController(_ controller: DataScannerViewController, context: Context) {}
+                                              ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:286:10: note: add @available attribute to enclosing instance method
+    func updateUIViewController(_ controller: DataScannerViewController, context: Context) {}
+         ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:254:8: note: add @available attribute to enclosing struct
+struct InviteCamera: UIViewControllerRepresentable {
+       ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:287:57: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+    static func dismantleUIViewController(_ controller: DataScannerViewController, coordinator: Coordinator) {
+                                                        ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:287:17: note: add @available attribute to enclosing static method
+    static func dismantleUIViewController(_ controller: DataScannerViewController, coordinator: Coordinator) {
+                ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:254:8: note: add @available attribute to enclosing struct
+struct InviteCamera: UIViewControllerRepresentable {
+       ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:254:8: warning: protocol 'UIViewControllerRepresentable' requires 'DataScannerViewController' to be available in iOS 15.0 and newer; this will be an error in a future Swift language mode
+struct InviteCamera: UIViewControllerRepresentable {
+       ^
+VisionKit.DataScannerViewController:3:31: note: 'DataScannerViewController' declared here
+@MainActor @objc public class DataScannerViewController : UIViewController {
+                              ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:279:22: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+        let camera = DataScannerViewController(recognizedDataTypes: [.barcode(symbologies: [.qr])], recognizesMultipleItems: false)
+                     ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:279:22: note: add 'if #available' version check
+        let camera = DataScannerViewController(recognizedDataTypes: [.barcode(symbologies: [.qr])], recognizesMultipleItems: false)
+                     ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:278:10: note: add @available attribute to enclosing instance method
+    func makeUIViewController(context: Context) -> DataScannerViewController {
+         ^
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:254:8: note: add @available attribute to enclosing struct
+struct InviteCamera: UIViewControllerRepresentable {
+       ^
+note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-Owholemodule, expected -Onone (in target 'ZIPFoundation' from project 'ZIPFoundation')
+note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'Wave' from project 'Wave')
+** BUILD FAILED **
+

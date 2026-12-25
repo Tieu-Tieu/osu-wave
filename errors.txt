@@ -1,0 +1,16 @@
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/ConnectView.swift:426:16: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/ConnectView.swift:427:66: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:264:37: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:264:84: error: 'RecognizedItem' is only available in iOS 16.0 or newer
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:264:112: error: 'RecognizedItem' is only available in iOS 16.0 or newer
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:273:37: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+        func dataScanner(_ scanner: DataScannerViewController, becameUnavailableWithError error: DataScannerViewController.ScanningUnavailable) {
+        func dataScanner(_ scanner: DataScannerViewController, becameUnavailableWithError error: DataScannerViewController.ScanningUnavailable) {
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:273:98: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+        func dataScanner(_ scanner: DataScannerViewController, becameUnavailableWithError error: DataScannerViewController.ScanningUnavailable) {
+        func dataScanner(_ scanner: DataScannerViewController, becameUnavailableWithError error: DataScannerViewController.ScanningUnavailable) {
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:278:52: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:286:47: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:287:57: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+/Users/runner/work/osu-wave/osu-wave/mobile/ios/Sources/MobileDesign.swift:279:22: error: 'DataScannerViewController' is only available in iOS 16.0 or newer
+** BUILD FAILED **
